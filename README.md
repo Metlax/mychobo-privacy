@@ -1,5 +1,5 @@
-# Mychobo Privacy Policy
+# 仕訳帖 Privacy Policy
 
-MychoboのプライバシーポリシーをGitHub Pagesで公開するためのリポジトリです。
+仕訳帖のプライバシーポリシーをGitHub Pagesで公開するためのリポジトリです。
 
 公開ページ: https://metlax.github.io/mychobo-privacy/
