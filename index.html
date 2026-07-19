@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="会計アプリ Mychobo のプライバシーポリシー">
+  <meta name="color-scheme" content="light dark">
+  <title>プライバシーポリシー | Mychobo</title>
+  <style>
+    :root {
+      --background: #f5f7f6;
+      --surface: #ffffff;
+      --text: #17211f;
+      --muted: #5e6d69;
+      --accent: #146b5f;
+      --accent-soft: #e5f2ef;
+      --border: #dce5e2;
+      --shadow: 0 20px 55px rgba(28, 60, 53, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101715;
+        --surface: #17201e;
+        --text: #edf4f2;
+        --muted: #afbfba;
+        --accent: #72c7b8;
+        --accent-soft: #1d3833;
+        --border: #2c3d39;
+        --shadow: none;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 56px auto;
+      padding: clamp(28px, 6vw, 64px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 14px;
+      padding: 5px 12px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 7vw, 3.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.035em;
+    }
+
+    .lead {
+      margin: 18px 0 8px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .updated {
+      margin: 0 0 38px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .summary {
+      margin-bottom: 40px;
+      padding: 18px 20px;
+      background: var(--accent-soft);
+      border-radius: 16px;
+      color: var(--text);
+    }
+
+    section {
+      padding: 28px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      line-height: 1.45;
+    }
+
+    p { margin: 10px 0; }
+
+    ul {
+      margin: 12px 0;
+      padding-left: 1.4em;
+    }
+
+    li + li { margin-top: 5px; }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover { text-decoration-thickness: 2px; }
+
+    footer {
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      main {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Mychobo</p>
+      <h1>プライバシーポリシー</h1>
+      <p class="lead">Mychobo（以下「本アプリ」）における、利用者情報の取り扱いについて説明します。</p>
+      <p class="updated">制定・最終更新：2026年7月20日</p>
+    </header>
+
+    <div class="summary">
+      本アプリに入力した帳簿データは、原則として利用者の端末内に保存されます。開発者が帳簿データを収集したり、外部サーバーへ自動送信したりすることはありません。
+    </div>
+
+    <section>
+      <h2>1. 本アプリで取り扱う情報</h2>
+      <p>本アプリは、利用者が入力または選択した次の情報を端末内で取り扱います。</p>
+      <ul>
+        <li>取引、仕訳、勘定科目、事業区分</li>
+        <li>不動産物件に関する情報</li>
+        <li>レシート画像、PDFなどの証憑ファイル</li>
+        <li>アプリ設定、編集・削除履歴</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. 情報の収集と外部送信</h2>
+      <p>開発者は、本アプリに入力された情報を収集しません。本アプリには、アカウント登録、広告、アクセス解析、トラッキング、銀行連携、クラウド同期はありません。</p>
+      <p>帳簿データや証憑ファイルを、開発者または第三者のサーバーへ自動送信する機能はありません。</p>
+    </section>
+
+    <section>
+      <h2>3. 写真・ファイルへのアクセス</h2>
+      <p>証憑を添付する際は、iOSの写真選択画面またはファイル選択画面を使用します。本アプリがアクセスするのは、利用者が明示的に選択した画像またはファイルのみです。</p>
+      <p>カメラ、位置情報、連絡先、マイクにはアクセスしません。</p>
+    </section>
+
+    <section>
+      <h2>4. データの書き出しと共有</h2>
+      <p>CSVや保管用データを書き出した場合、iOSの共有機能を通じて、利用者が選択した保存先または共有先へ送ることができます。</p>
+      <p>共有後の情報は、利用者が選択したサービスまたは保存先のプライバシーポリシーに従って取り扱われます。</p>
+    </section>
+
+    <section>
+      <h2>5. 保存期間と削除</h2>
+      <p>データは、利用者が本アプリを利用している間、端末内のアプリ専用領域に保存されます。</p>
+      <p>取引や証憑を削除済みにした場合、帳簿の履歴を保持するため、関連情報やファイルが端末内に保持されることがあります。削除済みデータは通常の一覧や集計から除外されますが、保管用データの書き出しには含まれる場合があります。</p>
+      <p>本アプリを端末から削除すると、通常はアプリ専用領域のデータも削除されます。ただし、端末やOSのバックアップから復元される場合は、Appleのバックアップ機能の仕様に従います。</p>
+    </section>
+
+    <section>
+      <h2>6. 第三者提供</h2>
+      <p>開発者は、本アプリの利用を通じて帳簿データを取得しないため、これらの情報を第三者へ販売または提供することはありません。</p>
+    </section>
+
+    <section>
+      <h2>7. セキュリティ</h2>
+      <p>本アプリのデータは、iOSが提供するアプリごとの保護領域に保存されます。端末のパスコードや生体認証など、iOSのセキュリティ機能を有効にすることを推奨します。</p>
+    </section>
+
+    <section>
+      <h2>8. 本ポリシーの変更</h2>
+      <p>本アプリの機能変更や法令・ガイドラインの変更に応じて、本ポリシーを改定することがあります。重要な変更がある場合は、本ページの更新日を変更してお知らせします。</p>
+    </section>
+
+    <section>
+      <h2>9. お問い合わせ</h2>
+      <p>本アプリおよび本ポリシーに関するお問い合わせは、次のメールアドレスへご連絡ください。</p>
+      <p><a href="mailto:no.maine@gmail.com">no.maine@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>GitHub Pagesについて</h2>
+      <p>本ページはGitHub Pagesを利用して公開しています。ページ閲覧時の技術情報については、<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーステートメント</a>をご確認ください。</p>
+    </section>
+
+    <footer>
+      © 2026 Mychobo
+    </footer>
+  </main>
+</body>
+</html>
